@@ -1,0 +1,12 @@
+<section class="banner"><div><span>SEU PRÓXIMO CARRO ESTÁ AQUI</span><h1>Encontre o veículo ideal para você</h1><p>Confira nossos veículos disponíveis.</p></div></section>
+<section class="conteudo">
+  <div class="titulo-linha"><div><h2>Veículos disponíveis</h2><p>Escolha seu próximo carro</p></div><input class="campo busca" [(ngModel)]="busca" placeholder="Pesquisar veículo"></div>
+  <p class="mensagem erro" *ngIf="erro">{{ erro }}</p>
+  <div class="grade">
+    <article class="card" *ngFor="let produto of produtosFiltrados">
+      <img [src]="produto.imagem" [alt]="produto.nome">
+      <div class="card-info"><h3>{{ produto.nome }}</h3><p>{{ produto.ano }} • {{ produto.km }}</p><p>{{ produto.cidade }}</p><strong>{{ produto.preco | currency:'BRL' }}</strong><button (click)="adicionar(produto)">Adicionar ao carrinho</button></div>
+    </article>
+  </div>
+  <p *ngIf="!erro && produtosFiltrados.length === 0">Nenhum veículo encontrado.</p>
+</section>

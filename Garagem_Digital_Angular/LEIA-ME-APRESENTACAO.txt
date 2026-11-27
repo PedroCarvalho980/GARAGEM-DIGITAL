@@ -1,0 +1,58 @@
+GARAGEM DIGITAL - VERSAO ORGANIZADA PARA APRESENTACAO
+
+O QUE O PROJETO TEM
+- Página inicial com veículos carregados pela API.
+- Pesquisa de veículos pelo nome.
+- Cadastro de clientes.
+- Login de cliente e administrador.
+- Área administrativa com cadastro, listagem, edição e exclusão de veículos.
+- Carrinho com remoção de itens e cálculo do total.
+- Finalização que registra o pedido na API.
+- Navegação por hash para funcionar no GitHub Pages.
+
+EXECUTAR NO SEU COMPUTADOR
+1. Abra esta pasta no VS Code.
+2. Abra Terminal > Novo Terminal.
+3. Execute: npm.cmd install
+4. Execute: npm.cmd start
+5. Abra: http://localhost:4200
+6. A API local fica em: http://localhost:3000
+
+LOGIN DE DEMONSTRAÇÃO
+E-mail: admin@garagem.com
+Senha: admin123
+
+PUBLICAR PARA A APRESENTACAO
+O GitHub Pages publica apenas o site Angular. A API precisa ficar hospedada separadamente.
+O arquivo render.yaml prepara um serviço de API no Render.
+
+PASSO A: PUBLICAR A API NO RENDER
+1. Envie esta pasta para um repositório no GitHub.
+2. Entre em https://render.com e crie uma conta.
+3. Escolha New > Blueprint.
+4. Conecte o repositório do projeto.
+5. O Render encontrará render.yaml. Confirme a criação do serviço.
+6. Aguarde a publicação e copie a URL gerada, por exemplo:
+   https://garagem-digital-api.onrender.com
+7. Abra src/app/servicos/api.service.ts.
+8. Troque http://localhost:3000 pela URL real do Render, sem barra no final.
+9. Salve e envie a alteração para o GitHub.
+
+PASSO B: PUBLICAR O SITE NO GITHUB PAGES
+1. No GitHub, abra o repositório do projeto.
+2. Entre em Settings > Pages.
+3. Em Build and deployment, escolha GitHub Actions.
+4. Entre na aba Actions e aguarde o fluxo "Publicar Garagem Digital no GitHub Pages" terminar.
+5. Quando ficar verde, abra Settings > Pages para copiar o endereço do site.
+
+NO DIA DA APRESENTACAO
+1. Use qualquer computador com internet.
+2. Abra o endereço do GitHub Pages no navegador.
+3. Para demonstrar o cadastro, login, CRUD e pedidos, a API do Render também precisa estar disponível.
+4. O serviço gratuito do Render pode demorar um pouco para acordar após um período sem uso.
+
+OBSERVACOES IMPORTANTES
+- JSON Server é uma API simples para fins acadêmicos, não é um sistema seguro de produção.
+- As senhas ficam em texto simples no JSON Server; não use dados reais.
+- O armazenamento gratuito do Render pode ser temporário. Dados criados na apresentação podem ser perdidos se o serviço reiniciar ou for republicado.
+- Para testar localmente, mantenha a URL http://localhost:3000 no api.service.ts. Para usar o site publicado, substitua pela URL da API hospedada.

@@ -1,0 +1,50 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Toyota Corolla 2.0",
+      "ano": 2022,
+      "km": "45.000 km",
+      "cidade": "São Paulo - SP",
+      "preco": 130000,
+      "imagem": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?w=900"
+    },
+    {
+      "id": 2,
+      "nome": "Honda Civic 1.5",
+      "ano": 2021,
+      "km": "60.000 km",
+      "cidade": "São Paulo - SP",
+      "preco": 125000,
+      "imagem": "https://images.unsplash.com/photo-1594070319944-7c0cbebb6f58?w=900"
+    },
+    {
+      "id": 3,
+      "nome": "Volkswagen Jetta",
+      "ano": 2022,
+      "km": "32.000 km",
+      "cidade": "Campinas - SP",
+      "preco": 118000,
+      "imagem": "https://images.unsplash.com/photo-1606611013016-969c19ba27bb?w=900"
+    },
+    {
+      "id": 4,
+      "nome": "Volkswagen Polo 1.0",
+      "ano": 2023,
+      "km": "25.000 km",
+      "cidade": "Santos - SP",
+      "preco": 95000,
+      "imagem": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?w=900"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": 1,
+      "nome": "Administrador",
+      "email": "admin@garagem.com",
+      "senha": "admin123",
+      "tipo": "admin"
+    }
+  ],
+  "pedidos": []
+}

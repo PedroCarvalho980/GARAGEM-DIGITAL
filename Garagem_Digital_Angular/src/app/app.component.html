@@ -1,0 +1,13 @@
+<header class="topo">
+  <a class="marca" routerLink="/">GARAGEM DIGITAL</a>
+  <nav>
+    <a routerLink="/">Veículos</a>
+    <a routerLink="/carrinho">Carrinho</a>
+    <a routerLink="/cadastro">Cadastrar</a>
+    <a routerLink="/login">Login</a>
+    <a routerLink="/admin" *ngIf="usuario()?.tipo === 'admin'">Admin</a>
+    <button class="sair" *ngIf="usuario()" (click)="sair()">Sair</button>
+  </nav>
+</header>
+<main><router-outlet></router-outlet></main>
+<footer>Garagem Digital - Encontre seu próximo veículo</footer>
