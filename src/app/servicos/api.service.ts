@@ -5,7 +5,7 @@ import { Pedido, Produto, Usuario } from '../models';
 
 @Injectable({ providedIn: 'root' })
 export class ApiService {
-  private url = 'http://localhost:3000';
+  private url = 'https://garagem-digital-api.onrender.com';
 
   constructor(private http: HttpClient) {}
 
